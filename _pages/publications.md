@@ -70,7 +70,7 @@ image: /images/glacier-tsunami-web.jpg
 <div class="callout">
   <p class="eyebrow eyebrow--light">Complete record</p>
   <h2>Approximately forty papers published or under review—about thirty from the UW period.</h2>
-  <p>The selected work includes contributions to <em>Nature</em> and <em>Science</em>. The CV provides the complete record through September 2026, including submitted manuscripts, presentations, contribution statements, grants, mentoring, teaching, and service; Google Scholar and ORCID provide continuously updated publication indexes.</p>
+  <p>The selected work includes contributions to <em>Nature</em> and <em>Science</em>. The CV provides the complete record through November 2026, including submitted manuscripts, presentations, contribution statements, grants, mentoring, teaching, and service; Google Scholar and ORCID provide continuously updated publication indexes.</p>
   <div class="button-row">
     <a class="button button--light" href="{{ '/files/cv.pdf' | relative_url }}">Download the CV</a>
     <a class="button" href="https://scholar.google.com/citations?user=QLRsDhMAAAAJ&hl=en">Google Scholar</a>

@@ -16,7 +16,7 @@ image: /images/ekas-web.jpg
 </div>
 
 <div class="opportunity-status">
-  <p><strong>CV numbering:</strong> Bracketed paper numbers follow the reverse-chronological “Peer-Reviewed Publications” list in the <a href="{{ '/files/cv.pdf' | relative_url }}">7 September 2026 CV</a>, with submitted manuscripts listed before published papers. Each linked number opens the paper’s DOI record.</p>
+  <p><strong>CV numbering:</strong> Bracketed paper numbers follow the reverse-chronological “Peer-Reviewed Publications” list in the <a href="{{ '/files/cv.pdf' | relative_url }}">2 November 2026 CV</a>, with submitted manuscripts listed before published papers. Each linked number opens the paper’s DOI record.</p>
 </div>
 
 <section class="research-section" id="fracture">
