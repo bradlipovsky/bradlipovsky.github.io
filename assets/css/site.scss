@@ -561,9 +561,13 @@ select { font: inherit; }
 .person-card__links { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: auto 0 0; padding: 0; list-style: none; }
 .person-card__links a { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em; text-decoration: none; text-transform: uppercase; }
 
+.alumni-group + .alumni-group { margin-top: 3rem; }
+.alumni-group__heading { display: flex; margin: 0 0 0.85rem; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.alumni-group__heading h3 { margin: 0; font-family: var(--display); font-size: clamp(1.35rem, 2.2vw, 1.75rem); font-weight: 500; letter-spacing: -0.02em; }
+.alumni-group__heading span { color: var(--ink-soft); font-size: 0.8rem; }
 .alumni-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 2rem; border-top: 1px solid var(--line); }
 .alumni-item { padding: 1.35rem 0; border-bottom: 1px solid var(--line); }
-.alumni-item h3 { margin: 0; font-size: 0.98rem; }
+.alumni-item h3, .alumni-item h4 { margin: 0; font-size: 0.98rem; }
 .alumni-item p { margin: 0.3rem 0 0; color: var(--ink-soft); font-size: 0.82rem; }
 
 .publication-canon { display: grid; grid-template-columns: minmax(17rem, 0.48fr) minmax(0, 1fr); gap: 4rem; margin: 0 0 6rem; padding: clamp(2rem, 5vw, 4rem); background: var(--ice-soft); border: 1px solid var(--line); border-radius: 0.35rem; }
@@ -693,8 +697,9 @@ select { font: inherit; }
   .impact-strip__grid { grid-template-columns: 1fr; }
   .impact-stat { min-height: auto; border-top: 1px solid rgba(255, 255, 255, 0.24); border-left: 1px solid rgba(255, 255, 255, 0.24); }
   .impact-stat:first-child { border-top: 0; }
-  .person-section__heading { align-items: flex-start; flex-direction: column; }
+  .person-section__heading, .alumni-group__heading { align-items: flex-start; flex-direction: column; }
   .person-section__heading span { padding-bottom: 0.8rem; }
+  .alumni-group__heading { gap: 0.25rem; }
   .person-grid, .alumni-list, .course-grid { grid-template-columns: 1fr; }
   .pub-card { grid-template-columns: 1fr; gap: 1rem; }
   .pub-card__link { justify-self: start; }

@@ -20,7 +20,7 @@ image: /images/camping-web.jpg
 <section class="person-section">
   <div class="person-section__heading">
     <h2>{{ section.group }}</h2>
-    <span>{{ section.people | size }} group members</span>
+    <span>{{ section.people | size }} group {% if section.people.size == 1 %}member{% else %}members{% endif %}</span>
   </div>
   <div class="person-grid">
     {% for person in section.people %}
@@ -55,14 +55,22 @@ image: /images/camping-web.jpg
     <h2>Alumni</h2>
     <span>A growing network across research, industry, and public service</span>
   </div>
-  <div class="alumni-list">
-    {% for person in site.data.people.alumni %}
-    <article class="alumni-item">
-      <h3>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>
-      <p>{{ person.period }}{% if person.focus %} · {{ person.focus }}{% endif %}{% if person.destination %}<br>{{ person.destination }}{% endif %}</p>
-    </article>
-    {% endfor %}
+  {% for section in site.data.people.alumni %}
+  <div class="alumni-group">
+    <div class="alumni-group__heading">
+      <h3>{{ section.group }}</h3>
+      <span>{{ section.people | size }} alumni</span>
+    </div>
+    <div class="alumni-list">
+      {% for person in section.people %}
+      <article class="alumni-item">
+        <h4>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h4>
+        <p>{{ person.period }}{% if person.focus %} · {{ person.focus }}{% endif %}{% if person.destination %}<br>{{ person.destination }}{% endif %}</p>
+      </article>
+      {% endfor %}
+    </div>
   </div>
+  {% endfor %}
 </section>
 
 <div class="callout">
